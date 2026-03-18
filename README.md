@@ -1,5 +1,10 @@
 # CHIP-8 Emulator
 
+## Resources
+
+1. **[Cowgod's CHIP-8 Technical Reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)**
+2. **[Corax89's Test ROMs](https://github.com/corax89/chip8-test-rom)**
+
 ## Features
 
 ## Dependencies
