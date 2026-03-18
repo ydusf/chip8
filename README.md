@@ -1,5 +1,7 @@
 # CHIP-8 Emulator
 
+A lightweight CHIP-8 interpreter written in C++
+
 ## Resources
 
 1. **[Cowgod's CHIP-8 Technical Reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM)**
@@ -9,7 +11,10 @@
 
 ## Dependencies
 
-**Clone and build**
-    git clone ... (no remote repository yet)
-    cd chip8
-    ./run.sh (chmod 755 run.sh if no permissions)
+**Clone and build:**
+
+```bash
+git clone [https://github.com/ydusf/chip8.git](https://github.com/ydusf/chip8.git)
+cd chip8
+chmod +x run.sh
+./run.sh
