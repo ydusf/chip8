@@ -2,17 +2,18 @@
 
 #include <cstdint>
 
-struct State;
+#include "state.hpp"
+
 
 // 0-series
 inline void OP_0nnn(State& state, uint16_t opcode) // SYS addr
 {
-    
+
 }; 
 
 inline void OP_00E0(State& state, uint16_t opcode) // CLS
 {
-
+    
 }; 
 
 inline void OP_00EE(State& state, uint16_t opcode) // RET
