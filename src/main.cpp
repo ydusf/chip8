@@ -11,7 +11,7 @@
 #include <thread>
 #include <chrono>
 
-#include "opcodes.hpp"
+#include "../inc/state.hpp"
 
 
 void load_hex_into_binary_file(const std::string& hex_data, const char* file)

@@ -3,8 +3,8 @@
 #include <fstream>
 #include <algorithm>
 
-#include "state.hpp"
-#include "opcodes.hpp"
+#include "../inc/state.hpp"
+#include "../inc/opcodes.hpp"
 
 static void Table0(State& state, uint16_t opcode)
 { 
