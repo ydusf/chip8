@@ -14,7 +14,7 @@ A lightweight CHIP-8 interpreter written in C++
 **Clone and build:**
 
 ```bash
-git clone [https://github.com/ydusf/chip8.git](https://github.com/ydusf/chip8.git)
+git clone https://github.com/ydusf/chip8.git
 cd chip8
 chmod +x run.sh
 ./run.sh
