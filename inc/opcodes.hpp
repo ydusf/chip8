@@ -222,16 +222,20 @@ inline void OP_Fx0A(State& state, uint16_t opcode) // LD Vx, K
 
 inline void OP_Fx15(State& state, uint16_t opcode) // LD DT, Vx
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    state.dtreg = state.vregs[x];
 }; 
 
 inline void OP_Fx18(State& state, uint16_t opcode) // LD ST, Vx
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    state.streg = state.vregs[x];
 }; 
+
 inline void OP_Fx1E(State& state, uint16_t opcode) // ADD I, Vx
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    state.ireg += state.vregs[x];
 }; 
 
 inline void OP_Fx29(State& state, uint16_t opcode) // LD F, Vx
@@ -241,15 +245,27 @@ inline void OP_Fx29(State& state, uint16_t opcode) // LD F, Vx
 
 inline void OP_Fx33(State& state, uint16_t opcode) // LD B, Vx
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    uint8_t vx = state.vregs[x];
+    state.mem[state.ireg] = vx / 100;
+    state.mem[state.ireg + 1] = (vx / 10) % 10;
+    state.mem[state.ireg + 2] = vx % 10;
 }; 
 
 inline void OP_Fx55(State& state, uint16_t opcode) // LD [I], Vx
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    for(std::size_t i{}; i <= x; ++i)
+    {
+        state.mem[state.ireg + i] = state.vregs[i];
+    }
 }; 
 
 inline void OP_Fx65(State& state, uint16_t opcode) // LD Vx, [I]
 {
-
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    for(std::size_t i{}; i <= x; ++i)
+    {
+        state.vregs[i] = state.mem[state.ireg + i];
+    }
 }; 
