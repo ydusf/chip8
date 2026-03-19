@@ -6,9 +6,8 @@ echo "Compiling..."
 
 g++ -std=c++23 src/*.cpp \
     -I./lib/SDL/include \
-    -L./lib/SDL/build \
+    ./lib/SDL/build/libSDL2-2.0.dylib \
     -Wl,-rpath,./lib/SDL/build \
-    -lSDL2 -lSDL2main \
     -o main
 
 echo "Running..."

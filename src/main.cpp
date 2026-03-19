@@ -1,3 +1,5 @@
+#include <SDL.h>
+
 #include <iostream>
 #include <iomanip>
 
@@ -35,32 +37,34 @@ void load_hex_into_binary_file(const std::string& hex_data, const char* file)
     }
 }
 
-int main()
+int main(int argc, char* argv[])
 {
-    State state;
-    state.init();
+    // State state;
+    // state.init();
 
-    // const std::string hex_data = 
-    //     "00 E0 A2 2A 60 0C 61 08 D0 1F 70 09 A2 39 D0 1F "
-    //     "A2 48 70 08 D0 1F 12 28 00 EE 80 00 80 00 80 00 "
-    //     "80 00 00 00 00 00 00 00 12 12 12 12 12 12 12 12 "
-    //     "00 00 00 00 00 00 00 00 3C 3C 3C 3C 3C 3C 3C 3C "
-    //     "3C 3C 3C 3C 3C 3C 3C 3C 00 00 00 00 00 00 00 00";
+    // // const std::string hex_data = 
+    // //     "00 E0 A2 2A 60 0C 61 08 D0 1F 70 09 A2 39 D0 1F "
+    // //     "A2 48 70 08 D0 1F 12 28 00 EE 80 00 80 00 80 00 "
+    // //     "80 00 00 00 00 00 00 00 12 12 12 12 12 12 12 12 "
+    // //     "00 00 00 00 00 00 00 00 3C 3C 3C 3C 3C 3C 3C 3C "
+    // //     "3C 3C 3C 3C 3C 3C 3C 3C 00 00 00 00 00 00 00 00";
 
-    // load_hex_into_binary_file(hex_data, "ibm.ch8");
+    // // load_hex_into_binary_file(hex_data, "ibm.ch8");
 
-    state.load_into_mem("ibm.ch8");
+    // state.load_into_mem("ibm.ch8");
 
-    // state.print_bytes(0x200, 0x250);
+    // // state.print_bytes(0x200, 0x250);
 
-    while (true)
-    {
-        state.cycle();
+    // while (true)
+    // {
+    //     state.cycle();
 
-        // Update timers
+    //     // Update timers
 
-        // Update the screen
+    //     // Update the screen
 
-        std::this_thread::sleep_for(std::chrono::microseconds(1000000 / 700));
-    }
+    //     std::this_thread::sleep_for(std::chrono::microseconds(1000000 / 700));
+    // }
 }
+
+
