@@ -193,7 +193,22 @@ inline void OP_Cxnn(State& state, uint16_t opcode) // RND Vx, byte
 
 inline void OP_Dxyn(State& state, uint16_t opcode) // DRW Vx, Vy, nibble
 {
+    uint8_t x = static_cast<uint8_t>((opcode & 0x0F00) >> 8);
+    uint8_t y = static_cast<uint8_t>((opcode & 0x00F0) >> 4);
+    uint8_t n = static_cast<uint8_t>(opcode & 0x000F);
+    
+    // uint8_t bytes[n];
+    // for(std::size_t i{}; i < n; ++i)
+    // {
+    //     bytes[i] = state.mem[state.ireg + i];
+    // }
 
+
+    // MORE NEEDS DOING HERE MORE NEEDS DOING HERE
+    // MORE NEEDS DOING HERE MORE NEEDS DOING HERE
+    // MORE NEEDS DOING HERE MORE NEEDS DOING HERE
+    // MORE NEEDS DOING HERE MORE NEEDS DOING HERE
+    // MORE NEEDS DOING HERE MORE NEEDS DOING HERE
 }; 
 
 

@@ -3,6 +3,8 @@
 #include <fstream>
 #include <algorithm>
 
+#include <inttypes.h>
+
 #include "../inc/state.hpp"
 #include "../inc/opcodes.hpp"
 
@@ -149,6 +151,7 @@ uint16_t State::fetch()
 
 void State::execute(uint16_t opcode)
 {
+    printf("Executing instruction: 0x%04" PRIX16 "\n", opcode);
     main_table[(opcode & 0xF000) >> 12](*this, opcode);
 }
 
